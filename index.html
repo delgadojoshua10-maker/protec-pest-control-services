@@ -1,0 +1,309 @@
+<img src="logo.png">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROTEC Pest Control Services</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7f9;
+color:#222;
+}
+
+header{
+background:#0b2c55;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:65px;
+}
+
+.logo h2{
+color:#fff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1500&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:#2f8f4e;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+section{
+padding:70px 8%;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+color:#0b2c55;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#2f8f4e;
+margin-bottom:15px;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.step{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.step h2{
+color:#2f8f4e;
+font-size:45px;
+margin-bottom:10px;
+}
+
+.contact{
+background:#0b2c55;
+color:white;
+text-align:center;
+}
+
+.contact p{
+margin:12px;
+font-size:18px;
+}
+
+footer{
+background:#081b35;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.call{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#2f8f4e;
+color:white;
+padding:15px 22px;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<img src="logo.png">
+<h2>PROTEC Pest Control Services</h2>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>SAFE SPACES.<br>HEALTHY PLACES.<br>PEST-FREE.</h1>
+
+<p>Professional Pest Control Solutions for Homes & Businesses</p>
+
+<a href="#contact" class="btn">FREE SITE INSPECTION</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<p style="max-width:900px;margin:auto;text-align:center;font-size:18px;">
+PROTEC Pest Control Services delivers reliable, safe, and effective pest management solutions for residential, commercial, and industrial properties. Our mission is to protect your family, employees, and property from unwanted pests using environmentally responsible methods.
+</p>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏠 General Pest Control</h3>
+<p>Complete protection against common household pests.</p>
+</div>
+
+<div class="card">
+<h3>🪳 Cockroach Control</h3>
+<p>Effective treatment to eliminate cockroach infestations.</p>
+</div>
+
+<div class="card">
+<h3>🐀 Rodent Control</h3>
+<p>Professional rat and mouse control solutions.</p>
+</div>
+
+<div class="card">
+<h3>🐜 Termite Control</h3>
+<p>Protect your home from costly termite damage.</p>
+</div>
+
+<div class="card">
+<h3>🧴 Disinfection Services</h3>
+<p>Keep your surroundings clean and sanitized.</p>
+</div>
+
+<div class="card">
+<h3>🏢 Commercial Pest Control</h3>
+<p>Pest management for offices, restaurants, warehouses, and businesses.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">How It Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<h2>1</h2>
+<h3>Inspection</h3>
+<p>We inspect the entire property and identify pest problems.</p>
+</div>
+
+<div class="step">
+<h2>2</h2>
+<h3>Treatment</h3>
+<p>Safe and effective treatment is applied by professionals.</p>
+</div>
+
+<div class="step">
+<h2>3</h2>
+<h3>Protection</h3>
+<p>Continuous protection to prevent future infestations.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 +63 991 453 5714</p>
+
+<p>📧 protec.pestcontrolservices20@gmail.com</p>
+
+<p><strong>FREE SITE INSPECTION & QUOTATION</strong></p>
+
+</section>
+
+<footer>
+
+© 2026 PROTEC Pest Control Services<br>
+Protecting What Matters Most.
+
+</footer>
+
+<a class="call" href="tel:+639914535714">
+📞 Call Now
+</a>
+
+</body>
+</html>
